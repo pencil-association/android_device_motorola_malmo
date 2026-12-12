@@ -125,3 +125,8 @@ PRODUCT_PACKAGES += \
 
 # Vendor
 $(call inherit-product, vendor/motorola/malmo/malmo-vendor.mk)
+
+# VoltageOS
+ifneq ($(wildcard vendor/voltage/config/common.mk),)
+DEVICE_PACKAGE_OVERLAYS += device/motorola/malmo/overlay-voltage
+endif
