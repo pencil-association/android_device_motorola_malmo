@@ -9,3 +9,10 @@ prebuilt_etc {
     sub_dir: "init/hw",
     vendor: true,
 }
+
+prebuilt_etc {
+    name: "nfc-service-nxp_override.rc",
+    src: "etc/nfc-service-nxp_override.rc",
+    sub_dir: "init",
+    vendor: true,
+}

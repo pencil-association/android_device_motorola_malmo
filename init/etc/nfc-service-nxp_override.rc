@@ -1,0 +1,14 @@
+# NXP NFC only on SKUs whose hardware descriptor reports it;
+# overrides the HAL's own always-on service (nfc-service-nxp.rc).
+on boot && property:ro.vendor.hw.nfc=nq
+    start vendor.nfc_hal_service
+
+on boot && property:ro.vendor.hw.nfc=ese_nq
+    start vendor.nfc_hal_service
+
+service vendor.nfc_hal_service /vendor/bin/hw/android.hardware.nfc-service.nxp
+    override
+    class early_hal
+    user nfc
+    group nfc drmrpc system
+    disabled
