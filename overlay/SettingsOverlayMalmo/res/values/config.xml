@@ -1,7 +1,4 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
     <bool name="config_show_smooth_display">true</bool>
-    <!-- Optical UDFPS center is y=2154, radius=91 (bottom=2245) on a 2400px screen;
-         the default 280px padding pushes the enrollment view off-screen (2525 > 2400). -->
-    <integer name="config_udfpsEnrollProgressBar">130</integer>
 </resources>
